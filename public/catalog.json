@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-26T11:37:55.477Z",
+  "updatedAt": "2026-11-29T11:08:41.444Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -16,6 +16,22 @@
     }
   ],
   "items": [
+    {
+      "id": "e13200b9f53a848aa1df10b9",
+      "title": "ニュース！オモコロウォッチ！197「Be cool！ Everybody, be cool！」",
+      "createdAt": "2026-11-28T15:00:17.000Z",
+      "playlistId": "watch",
+      "sourceUrl": "https://omocoro.jp/radio/599537/",
+      "url": "https://omocoro.heteml.net/radio/watch/watch197.mp3"
+    },
+    {
+      "id": "62eb12798445b86f4eafd0f2",
+      "title": "【340】ラジオ・モンゴルナイトフィーバー  「TAKE2」",
+      "createdAt": "2026-11-27T15:01:17.000Z",
+      "playlistId": "mongol",
+      "sourceUrl": "https://omocoro.jp/radio/600001/",
+      "url": "https://omocoro.heteml.net/radio/mongol/340/20261128.mp3"
+    },
     {
       "id": "584b6750f6d3cf843cfec242",
       "title": "【543】ARuFa・恐山の匿名ラジオ「結婚式や葬式以外の『新しい式』を考えよう！！」",
