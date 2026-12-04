@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T11:08:41.444Z",
+  "updatedAt": "2026-12-04T03:40:16.473Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -16,6 +16,14 @@
     }
   ],
   "items": [
+    {
+      "id": "0fb63893d6dbefa824684a4c",
+      "title": "【544】ARuFa・恐山の匿名ラジオ「伝説の珍獣になって探検隊に追われてみたい！」",
+      "createdAt": "2026-12-02T15:00:21.000Z",
+      "playlistId": "tokumei",
+      "sourceUrl": "https://omocoro.jp/radio/600381/",
+      "url": "https://omocoro.heteml.net/radio/tokumei/5n44.mp3"
+    },
     {
       "id": "e13200b9f53a848aa1df10b9",
       "title": "ニュース！オモコロウォッチ！197「Be cool！ Everybody, be cool！」",
