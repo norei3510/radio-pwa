@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T03:40:16.473Z",
+  "updatedAt": "2026-12-06T11:01:57.630Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -16,6 +16,22 @@
     }
   ],
   "items": [
+    {
+      "id": "93e3747c4e51919bc140faeb",
+      "title": "ニュース！オモコロウォッチ！198「ギュらってギュらってお盆玉」",
+      "createdAt": "2026-12-05T15:00:05.000Z",
+      "playlistId": "watch",
+      "sourceUrl": "https://omocoro.jp/radio/600591/",
+      "url": "https://omocoro.heteml.net/radio/watch/watch197.mp3"
+    },
+    {
+      "id": "6a88e3b5e403b73f23150ccf",
+      "title": "【341】ラジオ・モンゴルナイトフィーバー  「ヤスミノ＆山口むつおのシャンプ〜の時間よ」",
+      "createdAt": "2026-12-04T15:00:46.000Z",
+      "playlistId": "mongol",
+      "sourceUrl": "https://omocoro.jp/radio/600575/",
+      "url": "https://omocoro.heteml.net/radio/mongol/341/20261205.mp3"
+    },
     {
       "id": "0fb63893d6dbefa824684a4c",
       "title": "【544】ARuFa・恐山の匿名ラジオ「伝説の珍獣になって探検隊に追われてみたい！」",
