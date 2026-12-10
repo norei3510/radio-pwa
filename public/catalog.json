@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T12:17:19.435Z",
+  "updatedAt": "2026-12-10T17:24:00.486Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -16,6 +16,14 @@
     }
   ],
   "items": [
+    {
+      "id": "59f1b5248d6516126cf2e82e",
+      "title": "【545】ARuFa・恐山の匿名ラジオ「日常で一瞬だけ味わえる嬉しい瞬間『時間のトロ』を探せ！」",
+      "createdAt": "2026-12-09T16:00:30.000Z",
+      "playlistId": "tokumei",
+      "sourceUrl": "https://omocoro.jp/radio/600990/",
+      "url": "https://omocoro.heteml.net/radio/tokumei/545ji.mp3"
+    },
     {
       "id": "93e3747c4e51919bc140faeb",
       "title": "ニュース！オモコロウォッチ！198「ギュらってギュらってお盆玉」",
