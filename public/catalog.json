@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T17:24:00.486Z",
+  "updatedAt": "2026-12-13T16:46:43.903Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -16,6 +16,22 @@
     }
   ],
   "items": [
+    {
+      "id": "f44cb84d619216d25fdab900",
+      "title": "ニュース！オモコロウォッチ！199「異国でバフをかけまくっていたら追放されてしまったのだが」",
+      "createdAt": "2026-12-12T15:00:38.000Z",
+      "playlistId": "watch",
+      "sourceUrl": "https://omocoro.jp/radio/601213/",
+      "url": "https://omocoro.heteml.net/radio/watch/watch199.mp3"
+    },
+    {
+      "id": "ce3a3c94e711693df47aaa5e",
+      "title": "【342】ラジオ・モンゴルナイトフィーバー  「奇跡！トピックが盛りだくさん」",
+      "createdAt": "2026-12-11T15:00:41.000Z",
+      "playlistId": "mongol",
+      "sourceUrl": "https://omocoro.jp/radio/601188/",
+      "url": "https://omocoro.heteml.net/radio/mongol/342/20261212.mp3"
+    },
     {
       "id": "59f1b5248d6516126cf2e82e",
       "title": "【545】ARuFa・恐山の匿名ラジオ「日常で一瞬だけ味わえる嬉しい瞬間『時間のトロ』を探せ！」",
