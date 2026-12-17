@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T16:46:43.903Z",
+  "updatedAt": "2026-12-17T08:59:17.287Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -16,6 +16,14 @@
     }
   ],
   "items": [
+    {
+      "id": "4e6c7bbede0aa0da2ee299ee",
+      "title": "【546】ARuFa・恐山の匿名ラジオ「実際マジで『狼男』になったらどうする！？マジで！」",
+      "createdAt": "2026-12-16T15:00:17.000Z",
+      "playlistId": "tokumei",
+      "sourceUrl": "https://omocoro.jp/radio/602069/",
+      "url": "https://omocoro.heteml.net/radio/tokumei/54t6.mp3"
+    },
     {
       "id": "f44cb84d619216d25fdab900",
       "title": "ニュース！オモコロウォッチ！199「異国でバフをかけまくっていたら追放されてしまったのだが」",
