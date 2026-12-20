@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T08:59:17.287Z",
+  "updatedAt": "2026-12-20T08:48:38.823Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -16,6 +16,22 @@
     }
   ],
   "items": [
+    {
+      "id": "723e529784ab750d0662bf11",
+      "title": "ニュース！オモコロウォッチ！200「お前のサムネなあ、青くなってきている」",
+      "createdAt": "2026-12-19T15:00:25.000Z",
+      "playlistId": "watch",
+      "sourceUrl": "https://omocoro.jp/radio/602498/",
+      "url": "https://omocoro.heteml.net/radio/watch/watch199.mp3"
+    },
+    {
+      "id": "0d85b5a22262557f5dc2048a",
+      "title": "【343】ラジオ・モンゴルナイトフィーバー  「今年の森羅万象ベストを話そうや」",
+      "createdAt": "2026-12-18T15:00:52.000Z",
+      "playlistId": "mongol",
+      "sourceUrl": "https://omocoro.jp/radio/602473/",
+      "url": "https://omocoro.heteml.net/radio/mongol/343/20261219.mp3"
+    },
     {
       "id": "4e6c7bbede0aa0da2ee299ee",
       "title": "【546】ARuFa・恐山の匿名ラジオ「実際マジで『狼男』になったらどうする！？マジで！」",
