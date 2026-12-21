@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T08:48:38.823Z",
+  "updatedAt": "2026-12-21T09:50:42.640Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -22,7 +22,7 @@
       "createdAt": "2026-12-19T15:00:25.000Z",
       "playlistId": "watch",
       "sourceUrl": "https://omocoro.jp/radio/602498/",
-      "url": "https://omocoro.heteml.net/radio/watch/watch199.mp3"
+      "url": "https://omocoro.heteml.net/radio/watch/watch200.mp3"
     },
     {
       "id": "0d85b5a22262557f5dc2048a",
