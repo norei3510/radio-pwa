@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T09:50:42.640Z",
+  "updatedAt": "2026-12-24T09:34:42.202Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -16,6 +16,14 @@
     }
   ],
   "items": [
+    {
+      "id": "ab304e05c33770b829fd485a",
+      "title": "【547】ARuFa・恐山の匿名ラジオ「サンタの新人研修について考えてみよう！」",
+      "createdAt": "2026-12-23T15:00:10.000Z",
+      "playlistId": "tokumei",
+      "sourceUrl": "https://omocoro.jp/radio/603759/",
+      "url": "https://omocoro.heteml.net/radio/tokumei/54t6.mp3"
+    },
     {
       "id": "723e529784ab750d0662bf11",
       "title": "ニュース！オモコロウォッチ！200「お前のサムネなあ、青くなってきている」",
