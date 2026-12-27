@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T09:34:42.202Z",
+  "updatedAt": "2026-12-27T09:34:56.942Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -17,12 +17,28 @@
   ],
   "items": [
     {
+      "id": "f7f52bba4455ddaceb5568f5",
+      "title": "ニュース！オモコロウォッチ！201「最初の許容値は切ない」",
+      "createdAt": "2026-12-26T15:00:38.000Z",
+      "playlistId": "watch",
+      "sourceUrl": "https://omocoro.jp/radio/604083/",
+      "url": "https://omocoro.heteml.net/radio/watch/watch200.mp3"
+    },
+    {
+      "id": "52079fd877475b5af6ab9cfc",
+      "title": "【344】ラジオ・モンゴルナイトフィーバー  「キャンプ場でコーヒーを飲もうや」",
+      "createdAt": "2026-12-25T15:00:04.000Z",
+      "playlistId": "mongol",
+      "sourceUrl": "https://omocoro.jp/radio/604122/",
+      "url": "https://omocoro.heteml.net/radio/mongol/344/20261226.mp3"
+    },
+    {
       "id": "ab304e05c33770b829fd485a",
       "title": "【547】ARuFa・恐山の匿名ラジオ「サンタの新人研修について考えてみよう！」",
       "createdAt": "2026-12-23T15:00:10.000Z",
       "playlistId": "tokumei",
       "sourceUrl": "https://omocoro.jp/radio/603759/",
-      "url": "https://omocoro.heteml.net/radio/tokumei/54t6.mp3"
+      "url": "https://omocoro.heteml.net/radio/tokumei/547eku.mp3"
     },
     {
       "id": "723e529784ab750d0662bf11",
