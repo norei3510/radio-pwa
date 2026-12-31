@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:30:33.503Z",
+  "updatedAt": "2026-12-31T09:56:08.298Z",
   "playlists": [
     {
       "id": "tokumei",
@@ -16,6 +16,14 @@
     }
   ],
   "items": [
+    {
+      "id": "771adb1ab88d023f224ce011",
+      "title": "【548】ARuFa・恐山の匿名ラジオ「もしも自分が『埋蔵金』を隠すならどうやって隠す！？」",
+      "createdAt": "2026-12-30T15:00:41.000Z",
+      "playlistId": "tokumei",
+      "sourceUrl": "https://omocoro.jp/radio/604268/",
+      "url": "https://omocoro.heteml.net/radio/tokumei/5re48y.mp3"
+    },
     {
       "id": "f7f52bba4455ddaceb5568f5",
       "title": "ニュース！オモコロウォッチ！201「最初の許容値は切ない」",
